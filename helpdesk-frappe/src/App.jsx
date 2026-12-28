@@ -1,7 +1,7 @@
 import TicketList from './TicketList.jsx'
 import React, { useCallback, useEffect, useState } from 'react'
 import { api } from './api.js'
-// import NewTicketForm from './NewTicketForm.jsx'
+import NewTicketForm from './NewTicketForm.jsx'
 import TicketDetail from './TicketDetail.jsx'
 
 function App() {
@@ -64,12 +64,11 @@ function App() {
           <TicketList meta={meta} onOpen={openTicket} />
         )}
         {view === 'new' && (
-          <h1>New Ticket Form Placeholder</h1>
-          // <NewTicketForm
-          //   meta={meta}
-          //   onDone={() => setView('list')}
-          //   onCancel={() => setView('list')}
-          // />
+          <NewTicketForm
+            meta={meta}
+            onDone={() => setView('list')}
+            onCancel={() => setView('list')}
+          />
         )}
         {view === 'detail' && selectedId && (
           <TicketDetail
