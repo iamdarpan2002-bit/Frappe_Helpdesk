@@ -2,7 +2,6 @@ import React, { useCallback, useEffect, useState } from 'react'
 import { api } from './api.js'
 import { StatusBadge } from './TicketList.jsx'
 
-// Component to display details of a single ticket 
 export default function TicketDetail({ ticketId, meta, onBack }) {
   const [ticket, setTicket] = useState(null)
   const [history, setHistory] = useState([])
