@@ -31,7 +31,7 @@ function App() {
     setView('detail')
   }, [])
 
-  const backToList = useCallback(() => {
+  const backToList = useCallback(() => { 
     setView('list')
     setSelectedId(null)
   }, [])
